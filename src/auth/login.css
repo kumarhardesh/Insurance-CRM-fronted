@@ -1,0 +1,258 @@
+/* Core Split Panel Container Frame */
+.split-layout-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+@media (min-width: 768px) {
+  .split-layout-container {
+    flex-direction: row;
+  }
+}
+
+/* LEFT PANEL - DESIGN MATCHING WORKSPACE */
+.left-workspace-side {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  background-color: #ffffff !important;
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+@media (min-width: 768px) {
+  .left-workspace-side {
+    width: 50%;
+  }
+}
+
+.login-form-inner-wrapper {
+  width: 100%;
+  max-width: 440px;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff !important;
+}
+
+/* Vector Core Logo Framework Layout */
+.brand-logo-frame {
+  width: 100% !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  margin-bottom: 25px !important;
+}
+
+.brand-logo-graphics {
+  width: 100% !important;
+  max-width: 410px !important;
+  height: auto !important;
+}
+
+/* Left Aligned Headers Typography */
+.left-typography-header {
+  text-align: left !important;
+  margin-bottom: 24px !important;
+}
+
+.left-typography-header h2 {
+  font-size: 26px !important;
+  font-weight: 700 !important;
+  color: #1a1a1a !important;
+  margin: 0 0 4px 0 !important;
+}
+
+.left-typography-header p {
+  font-size: 14px !important;
+  color: #666666 !important;
+  margin: 0 !important;
+}
+
+/* Crisp Clean Inputs List Form */
+.pixel-perfect-form {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 20px !important;
+}
+
+.clean-input-group {
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+.clean-input-group label {
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  color: #000000 !important;
+  margin-bottom: 8px !important;
+  text-align: left !important;
+}
+
+/* Standard Base Inputs Framework */
+.clean-input-group input[type="email"],
+.clean-password-wrapper {
+  width: 100% !important;
+  box-sizing: border-box !important;
+  background-color: #ffffff !important; 
+  border: 1px solid #cccccc !important; 
+  border-radius: 6px !important;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.clean-input-group input[type="email"] {
+  padding: 12px 14px !important;
+  font-size: 15px !important;
+  color: #000000 !important;
+  outline: none !important;
+}
+
+.clean-password-wrapper {
+  display: flex !important;
+  align-items: center !important;
+  position: relative !important;
+}
+
+.clean-password-wrapper input[type="password"],
+.clean-password-wrapper input[type="text"] {
+  flex: 1 !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  padding: 12px 45px 12px 14px !important;
+  background: transparent !important;
+  border: none !important;
+  outline: none !important;
+  font-size: 15px !important;
+  color: #000000 !important;
+  box-sizing: border-box !important;
+}
+
+.clean-input-group input[type="email"]:focus,
+.clean-password-wrapper:focus-within {
+  border-color: #113a70 !important;
+  box-shadow: 0 0 0 2px rgba(17, 58, 112, 0.1) !important;
+}
+
+/* Password Eye Holder Position Lock */
+.clean-eye-icon-holder {
+  position: absolute !important;
+  right: 14px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  cursor: pointer !important;
+  display: flex !important;
+  align-items: center !important;
+  -webkit-user-select: none !important; /* Safari/iOS fix */
+  user-select: none !important;        /* Standard */
+  z-index: 5 !important;
+}
+
+/* Metadata Control Line Row */
+.clean-utilities-row {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  font-size: 14px !important;
+}
+
+.clean-checkbox-box {
+  display: flex !important;
+  align-items: center !important;
+}
+
+.clean-checkbox-box input {
+  width: 16px !important;
+  height: 16px !important;
+  border: 1px solid #cccccc !important;
+  border-radius: 4px !important;
+  cursor: pointer !important;
+}
+
+.clean-checkbox-box label {
+  margin-left: 8px !important;
+  color: #333333 !important;
+  cursor: pointer !important;
+}
+
+.clean-forgot-anchor {
+  color: #113a70 !important;
+  text-decoration: none !important;
+  font-weight: 500 !important;
+}
+
+.clean-forgot-anchor:hover {
+  text-decoration: underline !important;
+}
+
+/* ROYAL NAVY BLUE FULL TRIGGER SUBMIT ACTION BUTTON */
+.clean-submit-action-btn {
+  width: 100% !important;
+  padding: 14px !important;
+  background-color: #113a70 !important; 
+  color: #ffffff !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  border: none !important;
+  border-radius: 6px !important;
+  cursor: pointer !important;
+  transition: background-color 0.15s ease !important;
+  margin-top: 6px !important;
+}
+
+.clean-submit-action-btn:hover {
+  background-color: #0c2b54 !important;
+}
+
+.clean-error-banner-text {
+  color: #ff3333 !important;
+  font-size: 13px !important;
+  text-align: center !important;
+  margin: 4px 0 0 0 !important;
+}
+
+/* RIGHT PANEL - BUSINESS PROMO AREA */
+.right-dashboard-promo-side {
+  display: none;
+  width: 100%;
+  background-color: #1e3a8a;
+  color: #ffffff;
+  padding: 40px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+@media (min-width: 768px) {
+  .right-dashboard-promo-side {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+  }
+}
+
+.promo-dashboard-embed {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.right-dashboard-promo-side h3 {
+  font-size: 24px;
+  margin: 24px 0 16px 0;
+  font-weight: 700;
+}
+
+.right-dashboard-promo-side p {
+  font-size: 14px;
+  color: #e2e8f0;
+  line-height: 1.6;
+  max-width: 400px;
+  margin: 0;
+}

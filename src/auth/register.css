@@ -1,0 +1,108 @@
+/* Layout Container: Screen ko 2 hisson mein baantna */
+.split-layout-container {
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Left Panel: Form Area */
+.left-workspace-side {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff;
+    padding: 20px;
+}
+
+.login-form-inner-wrapper {
+    width: 100%;
+    max-width: 400px;
+}
+
+.left-typography-header h2 {
+    color: #113a70;
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+.left-typography-header p {
+    color: #777777;
+    margin-bottom: 30px;
+}
+
+/* Input Fields Styling */
+.pixel-perfect-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.clean-input-group {
+    margin-bottom: 20px;
+}
+
+.clean-input-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.clean-input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 16px;
+    box-sizing: border-box; /* Padding ko width ke andar rakhta hai */
+}
+
+/* Button Styling */
+.clean-submit-action-btn {
+    width: 100%;
+    padding: 14px;
+    background-color: #113a70;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.clean-submit-action-btn:hover {
+    background-color: #0d2d56;
+}
+
+/* Right Panel: Promo Area */
+.right-dashboard-promo-side {
+    flex: 1;
+    background-color: #113a70;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px;
+}
+
+.right-dashboard-promo-side h3 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.right-dashboard-promo-side p {
+    font-size: 18px;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+    .right-dashboard-promo-side {
+        display: none; /* Mobile par promo side hide ho jayegi */
+    }
+}

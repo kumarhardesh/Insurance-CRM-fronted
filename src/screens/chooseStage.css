@@ -1,0 +1,49 @@
+.dashboard-container {
+  padding: 100px;
+  text-align: center;
+  border-color: #ffffff;
+}
+
+.grid-container {
+  display: flex;
+  flex-direction: row; /* Ensures elements are in a row */
+  justify-content: space-between; /* Distributes space evenly between items */
+  align-items: center; /* Center items vertically */
+  gap: 20px; /* Space between items */
+  overflow-x: auto; /* Allow horizontal scrolling if needed */
+}
+
+.grid-item {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+  flex: 0 0 auto; /* Prevent flex items from growing and shrinking */
+  width: 200px; /* Set a fixed width for items */
+  min-width: 150px; /* A reasonable min-width for very small screens */
+}
+
+.grid-item:hover {
+  transform: translateY(-5px);
+}
+
+.icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+p {
+  color: #7f8c8d;
+}
+
+/* Media query for very small screens */
+@media (max-width: 600px) {
+  .horizontal-grid-container {
+    flex-wrap: wrap; /* Stack items if screen is too small */
+  }
+
+  .grid-item {
+    max-width: 100%; /* Full width on small screens */
+  }
+}
